@@ -1,0 +1,129 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\manegerApi\\meneger\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93E1C4A0-8B6A-4D6A-8A9C-CA1D0FEA5C2B}|meneger\\meneger.csproj|e:\\manegerapi\\meneger\\meneger\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E1C4A0-8B6A-4D6A-8A9C-CA1D0FEA5C2B}|meneger\\meneger.csproj|solutionrelative:meneger\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E1C4A0-8B6A-4D6A-8A9C-CA1D0FEA5C2B}|meneger\\meneger.csproj|E:\\manegerApi\\meneger\\meneger\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{93E1C4A0-8B6A-4D6A-8A9C-CA1D0FEA5C2B}|meneger\\meneger.csproj|solutionrelative:meneger\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E1C4A0-8B6A-4D6A-8A9C-CA1D0FEA5C2B}|meneger\\meneger.csproj|e:\\manegerapi\\meneger\\meneger\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E1C4A0-8B6A-4D6A-8A9C-CA1D0FEA5C2B}|meneger\\meneger.csproj|solutionrelative:meneger\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93E1C4A0-8B6A-4D6A-8A9C-CA1D0FEA5C2B}|meneger\\meneger.csproj|e:\\manegerapi\\meneger\\meneger\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93E1C4A0-8B6A-4D6A-8A9C-CA1D0FEA5C2B}|meneger\\meneger.csproj|solutionrelative:meneger\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FB29A6C-8F15-4ECF-B6C0-63B993C64051}|Reposetory\\Reposetory.csproj|e:\\manegerapi\\meneger\\reposetory\\productreposetory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FB29A6C-8F15-4ECF-B6C0-63B993C64051}|Reposetory\\Reposetory.csproj|solutionrelative:reposetory\\productreposetory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2FB29A6C-8F15-4ECF-B6C0-63B993C64051}|Reposetory\\Reposetory.csproj|e:\\manegerapi\\meneger\\reposetory\\categoryreposetory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2FB29A6C-8F15-4ECF-B6C0-63B993C64051}|Reposetory\\Reposetory.csproj|solutionrelative:reposetory\\categoryreposetory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoryReposetory.cs",
+              "DocumentMoniker": "E:\\manegerApi\\meneger\\Reposetory\\CategoryReposetory.cs",
+              "RelativeDocumentMoniker": "Reposetory\\CategoryReposetory.cs",
+              "ToolTip": "E:\\manegerApi\\meneger\\Reposetory\\CategoryReposetory.cs",
+              "RelativeToolTip": "Reposetory\\CategoryReposetory.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:34:17.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\manegerApi\\meneger\\meneger\\Form1.cs",
+              "RelativeDocumentMoniker": "meneger\\Form1.cs",
+              "ToolTip": "E:\\manegerApi\\meneger\\meneger\\Form1.cs [Design]",
+              "RelativeToolTip": "meneger\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:12:11.889Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductReposetory.cs",
+              "DocumentMoniker": "E:\\manegerApi\\meneger\\Reposetory\\ProductReposetory.cs",
+              "RelativeDocumentMoniker": "Reposetory\\ProductReposetory.cs",
+              "ToolTip": "E:\\manegerApi\\meneger\\Reposetory\\ProductReposetory.cs",
+              "RelativeToolTip": "Reposetory\\ProductReposetory.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAcwE0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T20:03:46.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\manegerApi\\meneger\\meneger\\Form1.cs",
+              "RelativeDocumentMoniker": "meneger\\Form1.cs",
+              "ToolTip": "E:\\manegerApi\\meneger\\meneger\\Form1.cs",
+              "RelativeToolTip": "meneger\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:50:38.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "E:\\manegerApi\\meneger\\meneger\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "meneger\\Form1.Designer.cs",
+              "ToolTip": "E:\\manegerApi\\meneger\\meneger\\Form1.Designer.cs",
+              "RelativeToolTip": "meneger\\Form1.Designer.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAqwNMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:37:43.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\manegerApi\\meneger\\meneger\\Program.cs",
+              "RelativeDocumentMoniker": "meneger\\Program.cs",
+              "ToolTip": "E:\\manegerApi\\meneger\\meneger\\Program.cs",
+              "RelativeToolTip": "meneger\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T19:29:50.64Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

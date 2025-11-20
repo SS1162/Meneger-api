@@ -1,0 +1,11 @@
+E:\manegerApi\meneger\Entities\bin\Debug\net9.0\Entities.deps.json
+E:\manegerApi\meneger\Entities\bin\Debug\net9.0\Entities.dll
+E:\manegerApi\meneger\Entities\bin\Debug\net9.0\Entities.pdb
+E:\manegerApi\meneger\Entities\obj\Debug\net9.0\Entities.GeneratedMSBuildEditorConfig.editorconfig
+E:\manegerApi\meneger\Entities\obj\Debug\net9.0\Entities.AssemblyInfoInputs.cache
+E:\manegerApi\meneger\Entities\obj\Debug\net9.0\Entities.AssemblyInfo.cs
+E:\manegerApi\meneger\Entities\obj\Debug\net9.0\Entities.csproj.CoreCompileInputs.cache
+E:\manegerApi\meneger\Entities\obj\Debug\net9.0\Entities.dll
+E:\manegerApi\meneger\Entities\obj\Debug\net9.0\refint\Entities.dll
+E:\manegerApi\meneger\Entities\obj\Debug\net9.0\Entities.pdb
+E:\manegerApi\meneger\Entities\obj\Debug\net9.0\ref\Entities.dll

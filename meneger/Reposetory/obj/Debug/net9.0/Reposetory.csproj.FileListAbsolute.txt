@@ -1,0 +1,15 @@
+E:\manegerApi\meneger\Reposetory\bin\Debug\net9.0\Reposetory.deps.json
+E:\manegerApi\meneger\Reposetory\bin\Debug\net9.0\Reposetory.dll
+E:\manegerApi\meneger\Reposetory\bin\Debug\net9.0\Reposetory.pdb
+E:\manegerApi\meneger\Reposetory\bin\Debug\net9.0\Entities.dll
+E:\manegerApi\meneger\Reposetory\bin\Debug\net9.0\Entities.pdb
+E:\manegerApi\meneger\Reposetory\obj\Debug\net9.0\Reposetory.csproj.AssemblyReference.cache
+E:\manegerApi\meneger\Reposetory\obj\Debug\net9.0\Reposetory.GeneratedMSBuildEditorConfig.editorconfig
+E:\manegerApi\meneger\Reposetory\obj\Debug\net9.0\Reposetory.AssemblyInfoInputs.cache
+E:\manegerApi\meneger\Reposetory\obj\Debug\net9.0\Reposetory.AssemblyInfo.cs
+E:\manegerApi\meneger\Reposetory\obj\Debug\net9.0\Reposetory.csproj.CoreCompileInputs.cache
+E:\manegerApi\meneger\Reposetory\obj\Debug\net9.0\Reposetory.csproj.Up2Date
+E:\manegerApi\meneger\Reposetory\obj\Debug\net9.0\Reposetory.dll
+E:\manegerApi\meneger\Reposetory\obj\Debug\net9.0\refint\Reposetory.dll
+E:\manegerApi\meneger\Reposetory\obj\Debug\net9.0\Reposetory.pdb
+E:\manegerApi\meneger\Reposetory\obj\Debug\net9.0\ref\Reposetory.dll
